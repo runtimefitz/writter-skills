@@ -1,0 +1,4 @@
+interface:
+  display_name: "Script Writer Skill"
+  short_description: "Generate retention-optimized tech scripts"
+  default_prompt: "Use $script-writer-skill to draft a retention-optimized video script from this title and research."
